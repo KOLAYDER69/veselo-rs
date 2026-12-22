@@ -1,0 +1,17 @@
+[package]
+name = "veselo-ai"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+description = "Official Rust helper & typed models/config client for Veselo AI (veselo.ai) — unified OpenAI & Anthropic AI API (205 models) and OAuth 2.1 remote MCP server"
+homepage = "https://veselo.ai"
+documentation = "https://veselo.ai/docs"
+repository = "https://github.com/KOLAYDER69/veselo-rs"
+readme = "README.md"
+keywords = ["veselo", "ai", "llm", "mcp", "openai"]
+categories = ["api-bindings", "web-programming::http-client"]
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+ureq = { version = "2.10", default-features = false, features = ["tls", "json"] }
